@@ -1,0 +1,12 @@
+{
+  "name": "network-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "简易网上办公系统 - 项目报告生成工具",
+  "scripts": {
+    "report": "node report.js"
+  },
+  "dependencies": {
+    "docx": "^9.1.0"
+  }
+}
